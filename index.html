@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Yacht Club</title>
+	<!-- Css File Link -->
+	<link rel="stylesheet" href="./css/style.css">
+	<!-- Fontawesome Link -->
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+	<!-- Tailwindcss File Link -->
+	<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+	<div class="w-full max-w-[1400px] scale-x-100  mx-auto">
+		<nav class="w-full flex items-center justify-between px-[98px] py-5">
+			<img src="./images/logotype.svg" alt="This is navbar logo">
+			<div class="flex items-center gap-10">
+				<ul class="flex items-center gap-[30px]">
+					<li><a class="text-[14px] uppercase text-[#163152] font-[600]" href="#club">Наш клуб</a></li>
+					<li><a class="text-[14px] uppercase text-[#163152] font-[600]" href="#regatas">Регаты</a></li>
+					<li><a class="text-[14px] uppercase text-[#163152] font-[600]" href="#command">Команда</a></li>
+					<li><a class="text-[14px] uppercase text-[#163152] font-[600]" href="#learn">Обучение</a></li>
+					<li><a class="text-[14px] uppercase text-[#163152] font-[600]" href="#news">новости</a></li>
+					<li><a class="text-[14px] uppercase text-[#163152] font-[600]" href="#contact">Контакты</a></li>
+				</ul>
+				<i class="fa-regular fa-circle-user text-[36px] font-[400] cursor-pointer"></i>
+			</div>
+		</nav>
+		<header id="club" class="w-full px-[98px] flex items-center justify-between pt-[100px] mb-[120px]">
+			<div class="max-w-max relative">
+				<img src="./images/header-pic.png" srcset="./images/header-pic@2x.png" alt="this is beautiful yacht"
+					width="1070" height="426">
+				<h1 class="text-[44px] font-normal text-[#163152] italic uppercase absolute top-[-65px] left-24">
+					ПОД ПАРУСОМ <br>
+					<span class="text-[#FDFDFF] mt-3">ВМЕСТЕ</span>
+				</h1>
+
+				<div class="w-full text-white flex items-center justify-between pl-24 absolute bottom-0 bg-transparent">
+					<div class="flex items-center justify-center gap-4 cursor-pointer">
+						<h3 class="text-[10px] font-semibold uppercase">смотреть далее</h3>
+						<i class="fa-regular fa-circle-down text-[24px]"></i>
+					</div>
+					<div class="flex items-center justify-center">
+						<i
+							class="fa-solid fa-chevron-left text-[24px] text-[#163152] px-[42px] py-[30px] bg-white cursor-pointer"></i>
+						<i
+							class="fa-solid fa-chevron-right text-[24px] text-[#163152] px-[42px] py-[30px] bg-white cursor-pointer"></i>
+					</div>
+				</div>
+			</div>
+			<h2 class="rotate-90 w-max mr-[-70px] text-sm uppercase text-[#163152] font-semibold">
+				членство<span class="ml-[30px]">прогулки</span>
+			</h2>
+		</header>
+		<!-- ! mMin section -->
+		<main class="w-full px-[98px] flex flex-col gap-[120px]">
+			<!-- Recomendations -->
+			<div id="command" class="w-[1100px] flex items-center text-[#163152] self-end">
+				<div class="w-[500px] relative">
+					<h3 class="text-sm font-semibold uppercase mb-[10px]">20 октября - 19 апреля</h3>
+					<h2 class="text-2xl font-semibold mb-[35px]"><span class="border-b-2 pb-4 border-[#00C6BD]">Стань
+							част</span>ью команды</h2>
+					<p class="w-[290px] text-base">Хотите попробовать себя в яхтинге?
+						Наш клуб готов стать их воротами
+						в морскую культуру!</p>
+					<i
+						class="fa-solid fa-arrow-right absolute right-[70px] bottom-0 text-2xl p-[17px] border border-[#163152] rounded-[50%]"></i>
+				</div>
+				<img src="./images/first-main-pic.png" width="600" height="260" alt="the man on the yacht watching to sea ">
+			</div>
+			<div class="w-[1100px] flex flex-row-reverse items-center text-[#163152] self-start">
+				<div class="w-[500px] relative text-end flex flex-col items-end">
+					<h3 class="text-sm font-semibold uppercase mb-[10px]  self-end">26 октября - 31 марта</h3>
+					<h2 class="text-2xl font-semibold mb-[35px] self-end">Рожден<span class="border-b-2 pb-4 border-[#00C6BD]">ные
+							в воде</span></h2>
+					<p class="w-[360px] text-end self-end">Подарите вашим детям чувство свободы, независимости, а также вкус
+						жизни. Мир ярких эмоций и неописуемых ощущений! </p>
+					<i
+						class="fa-solid fa-arrow-left absolute left-[70px] bottom-0 text-2xl p-[17px] border border-[#163152] rounded-[50%]"></i>
+				</div>
+				<img src="./images/second-main-pic.png" width="600" height="260" alt="many childs smiling at yacht">
+			</div>
+
+			<!-- Rent Yacht -->
+			<div class="w-full">
+				<h2 class="text-center mb-14 text-[24px] font-semibold text-[#163152]">А<span
+						class="border-b-4 pb-4 border-[#00C6BD]">ренда яхт</span>ы</h2>
+				<div class="w-full flex items-center justify-between ">
+					<div class="w-[370px]  flex flex-col items-center p-[30px] shadow-xl">
+						<h3 class="mb-5 text-[#163152] text-xl font-medium">Катер Meridian 401</h3>
+						<img class="mb-4" src="./images/yacht-3.png" width="310" height="140" alt="Катер Meridian 401">
+						<p class=" mb-4 text-[#283C54] text-sm font-normal">Яхта 401 длиной 12.5 метров и шириной 4.2 метра,
+							вместимостью 11 человек</p>
+						<ul class="w-full mb-6">
+							<li class="flex items-center gap-[10px]">
+								<div class="w-2 h-2 bg-[#00C6BD] inline-block rounded-[50%]"></div>
+								<p class="text-[#283C54] text-sm font-normal">2 каюты</p>
+							</li>
+							<li class="flex items-center gap-[10px]">
+								<div class="w-2 h-2 bg-[#00C6BD] inline-block rounded-[50%]"></div>
+								<p class="text-[#283C54] text-sm font-normal">4 спальных места</p>
+							</li>
+							<li class="flex items-center gap-[10px]">
+								<div class="w-2 h-2 bg-[#00C6BD] inline-block rounded-[50%]"></div>
+								<p class="text-[#283C54] text-sm font-normal">аудиосистема, кондиционер</p>
+							</li>
+							<li class="flex items-center gap-[10px]">
+								<div class="w-2 h-2 bg-[#00C6BD] inline-block rounded-[50%]"></div>
+								<p class="text-[#283C54] text-sm font-normal">холодильник, микроволновка</p>
+							</li>
+							<li class="flex items-center gap-[10px]">
+								<div class="w-2 h-2 bg-[#00C6BD] inline-block rounded-[50%]"></div>
+								<p class="text-[#283C54] text-sm font-normal">душ, туалет</p>
+							</li>
+						</ul>
+						<div class="w-full flex items-center justify-between text-[18px] font-medium text-[#163152]">
+							<p>Цена:</p>
+							<p>14 000 ₽/час</p>
+						</div>
+					</div>
+					<div class="w-[370px]  flex flex-col items-center p-[30px] shadow-xl">
+						<h3 class="mb-5 text-[#163152] text-xl font-medium">Катер 60 Manhattan</h3>
+						<img class="mb-4" src="./images/yacht-2.png" width="310" height="140" alt="Катер 60 Manhattan">
+						<p class=" mb-4 text-[#283C54] text-sm font-normal">Двухпалубное судно VIP уровня длиной 20 метров,
+							вместимостью 10 человек</p>
+						<ul class="w-full mb-6">
+							<li class="flex items-center gap-[10px]">
+								<div class="w-2 h-2 bg-[#00C6BD] inline-block rounded-[50%]"></div>
+								<p class="text-[#283C54] text-sm font-normal">6 кают</p>
+							</li>
+							<li class="flex items-center gap-[10px]">
+								<div class="w-2 h-2 bg-[#00C6BD] inline-block rounded-[50%]"></div>
+								<p class="text-[#283C54] text-sm font-normal">носовая часть с огромной подушкой</p>
+							</li>
+							<li class="flex items-center gap-[10px]">
+								<div class="w-2 h-2 bg-[#00C6BD] inline-block rounded-[50%]"></div>
+								<p class="text-[#283C54] text-sm font-normal">просторный флайбридж</p>
+							</li>
+							<li class="flex items-center gap-[10px]">
+								<div class="w-2 h-2 bg-[#00C6BD] inline-block rounded-[50%]"></div>
+								<p class="text-[#283C54] text-sm font-normal">оборудованная кухня</p>
+							</li>
+							<li class="flex items-center gap-[10px]">
+								<div class="w-2 h-2 bg-[#00C6BD] inline-block rounded-[50%]"></div>
+								<p class="text-[#283C54] text-sm font-normal">джакузи</p>
+							</li>
+						</ul>
+						<div class="w-full flex items-center justify-between text-[18px] font-medium text-[#163152]">
+							<p>Цена:</p>
+							<p>25 000 ₽/час</p>
+						</div>
+					</div>
+					<div class="w-[370px]  flex flex-col items-center p-[30px] shadow-xl">
+						<h3 class="mb-5 text-[#163152] text-xl font-medium">Катер Meridian 401</h3>
+						<img class="mb-4" src="./images/yacht-1.png" width="310" height="140" alt="Катер Meridian 401">
+						<p class=" mb-4 text-[#283C54] text-sm font-normal">Моторная яхта длиной 11 метров
+							и вместимостью до 8 человек</p>
+						<ul class="w-full mb-6">
+							<li class="flex items-center gap-[10px]">
+								<div class="w-2 h-2 bg-[#00C6BD] inline-block rounded-[50%]"></div>
+								<p class="text-[#283C54] text-sm font-normal">4 каюты</p>
+							</li>
+							<li class="flex items-center gap-[10px]">
+								<div class="w-2 h-2 bg-[#00C6BD] inline-block rounded-[50%]"></div>
+								<p class="text-[#283C54] text-sm font-normal">6 спальных места</p>
+							</li>
+							<li class="flex items-center gap-[10px]">
+								<div class="w-2 h-2 bg-[#00C6BD] inline-block rounded-[50%]"></div>
+								<p class="text-[#283C54] text-sm font-normal">аудиосистема, кондиционер</p>
+							</li>
+							<li class="flex items-center gap-[10px]">
+								<div class="w-2 h-2 bg-[#00C6BD] inline-block rounded-[50%]"></div>
+								<p class="text-[#283C54] text-sm font-normal">холодильник, микроволновка</p>
+							</li>
+							<li class="flex items-center gap-[10px]">
+								<div class="w-2 h-2 bg-[#00C6BD] inline-block rounded-[50%]"></div>
+								<p class="text-[#283C54] text-sm font-normal">душ, туалет</p>
+							</li>
+						</ul>
+						<div class="w-full flex items-center justify-between text-[18px] font-medium text-[#163152]">
+							<p>Цена:</p>
+							<p>18 000 ₽/час</p>
+						</div>
+					</div>
+				</div>
+			</div>
+			<!-- feel the atmosphere -->
+			<div class="w-full">
+				<h2 class="text-center mb-14 text-[24px] font-semibold text-[#163152]">Почув<span
+						class="border-b-4 pb-4 border-[#00C6BD]">ствуйте атмо</span>сферу</h2>
+				<div class="mx-auto w-[630px] h-[360px]  flex items-center justify-center relative z-[0]">
+					<i
+						class="fa-solid fa-play text-[34px] text-[#00C6BD] py-[18px] cursor-pointer pl-[25px] pr-[19px] z-[4] rounded-[50%] bg-white"></i>
+					<img src="./images/gallery-photo-central.png" class="w-full h-full absolute left-0  top-0 z-[3]" alt="">
+					<img class="absolute  left-[-200px] z-[2]" src="./images/gallery-photo-left.png" alt="">
+					<img class="absolute  right-[-200px] z-[2]" src="./images/gallery-photo-right.jpg" alt="">
+				</div>
+			</div>
+			<!--  Wardroom -->
+			<div id="learn" class="w-[1100px] self-end text-[#163152] flex items-center gap-[100px]">
+				<div class="w-[430px] flex flex-col">
+					<h2 class="text-2xl font-semibold mb-9">
+						<span class="border-b-2 pb-4 border-[#00C6BD]">Кают-комп</span>ания
+					</h2>
+					<p class="w-[400px] text-base font-normal leading-[24px] text-[#283C54] mb-5">
+						Наш клуб является партнером одного из лучших 5-звездочных отелей города,Hyatt Regency. Мы обеспечиваем
+						лучшее обслуживание и сервис, чтобы сделать ваш отдых идеальным. </p>
+					<img src="./images/wardroom.png" width="430" height="180" alt="">
+				</div>
+				<div class="w-[570px] flex flex-wrap gap-14">
+					<div class="w-[244px] ">
+						<div
+							class="w-[60px] h-[60px] flex items-center justify-center mb-5 bg-white border border-[#00C6BD] rounded-[50%]">
+							<img class=" object-contain " src="./images/food.svg" alt="">
+						</div>
+						<h2 class="font-medium text-[18px] mb-[10px]">Изысканная кухня</h2>
+						<p class="w-full text-base font-normal leading-6">Блюда средиземноморской кухни от лучших поваров</p>
+					</div>
+					<div class="w-[244px] ">
+						<div
+							class="w-[60px] h-[60px] flex items-center justify-center mb-5  bg-white border border-[#00C6BD] rounded-[50%]">
+							<img class=" object-contain " src="./images/drink.svg" alt="">
+						</div>
+						<h2 class="font-medium text-[18px] mb-[10px]">Фирменные напитки</h2>
+						<p class="w-full text-base font-normal leading-6">Огромный выбор вкуснейших освежающих коктейлей </p>
+					</div>
+					<div class="w-[244px] ">
+						<div
+							class="w-[60px] h-[60px] flex items-center justify-center mb-5 bg-white border border-[#00C6BD] rounded-[50%]">
+							<img class=" object-contain " src="./images/double_bed.svg" alt="">
+						</div>
+						<h2 class="font-medium text-[18px] mb-[10px]">Полный комфорт</h2>
+						<p class="w-full text-base font-normal leading-6">Большие ортопедические двуспальные кровати</p>
+					</div>
+					<div class="w-[244px] ">
+						<div
+							class="w-[60px] h-[60px] flex items-center justify-center mb-5 bg-white border border-[#00C6BD] rounded-[50%]">
+							<img class=" object-contain " src="./images/hands.svg" alt="">
+						</div>
+						<h2 class="font-medium text-[18px] mb-[10px]">Помощь во всем</h2>
+						<p class="w-full text-base font-normal leading-6">Выполним любую просьбуи сделаем все, что захотите</p>
+					</div>
+				</div>
+			</div>
+			<!-- News section  -->
+			<div id="news" class="w-full ">
+				<h2 class="text-center mb-14 text-[24px] font-semibold text-[#163152]"><span
+						class="border-b-4 pb-4 border-[#00C6BD]">Новости</span></h2>
+				<div class="w-full flex items-center justify-center gap-[30px]">
+					<div class="w-[770px] h-[685px] shadow-xl flex flex-col ">
+						<img src="./images/captain.jpg" alt="This is captain" width="770" height="378">
+						<div class="w-full px-10 pb-10 pt-4">
+							<h4 class="text-sm font-normal text-[#283C5480] mb-5">Победитель регаты шкипер Иван Кулешов</h4>
+							<h3 class="font-semibold text-[22px] text-[#163152] mb-3">Итоги регаты Sochi Race Week 2020</h3>
+							<p class="w-[630px] text-[18px] font-normal text-[#283C54] leading-[26px] mb-[35px]">Свыше сотни
+								участников собирались на побережье Сочи, чтобы посоревноваться за главный приз. В
+								соревнованиях приняли участие как новички, так и моряки, имеющие за плечами немалый опыт.
+							</p>
+							<div class="w-full flex flex-row items-center justify-between ">
+								<div class="flex flex-row items-center justify-center gap-[15px]">
+									<img class="rounded-[50%]" src="./images/author-1.jpg" width="60" height="60" alt="">
+									<div class=" flex flex-col ">
+										<h4 class="text-base text-[#283C54] font-semibold">Артем Колесников</h4>
+										<p class="text-base font-normal text-[#283C5480]">20.06.2020</p>
+									</div>
+								</div>
+								<i class="fa-solid fa-share text-[22px] cursor-pointer ease-in active:scale-80"></i>
+							</div>
+						</div>
+					</div>
+					<div class="w-[370px] h-[685px] flex flex-col gap-5">
+						<div class="w-[370px] h-[330px] shadow-xl flex flex-col ">
+							<img src="./images/main-3.jpg" alt="This is captain" width="370" height="130">
+							<div class="w-full px-5 pb-5 pt-[10px]">
+								<h4 class="text-xs font-normal text-[#283C5480] mb-3">Участник выставки – яхта Golsling 3.15</h4>
+								<h3 class="font-semibold text-base text-[#163152] mb-2">Выставка Sochi Boat Show</h3>
+								<p class="w-full text-sm leading-[100%] font-normal text-[#283C54] mb-[20px]">Выставка
+									катеров и яхт Sochi Boat Show состоится с 19 по 29 июля 2020 года в нашем яхт-клубе. В программе будет
+									...
+								</p>
+								<div class="w-full flex flex-row items-center justify-between ">
+									<div class="flex flex-row items-center justify-center gap-[15px]">
+										<img class="rounded-[50%]" src="./images/author-2.jpg" width="37" height="37" alt="">
+										<div class=" flex flex-col ">
+											<h4 class="text-xs text-[#283C54] font-semibold">Денис Иванов</h4>
+											<p class="text-xs font-normal text-[#283C5480]">15.06.2020</p>
+										</div>
+									</div>
+									<i class="fa-solid fa-share text-[16px] cursor-pointer ease-in active:scale-80"></i>
+								</div>
+							</div>
+						</div>
+						<div class="w-[370px] h-[330px] shadow-xl flex flex-col ">
+							<img src="./images/main-2.jpg" alt="This is captain" width="370" height="130">
+							<div class="w-full px-5 pb-5 pt-[10px]">
+								<h4 class="text-xs font-normal text-[#283C5480] mb-3">Участница регаты 2019 Ирина Петрова</h4>
+								<h3 class="font-semibold text-base text-[#163152] mb-2">Регате быть!</h3>
+								<p class="w-full text-sm leading-[100%] font-normal text-[#283C54] mb-[20px]">Из-за карантина весенние
+									регаты отменили, но мы надеялись, что летние соревнования состоятся. С радостью сообщаем, что летняя
+									...
+								</p>
+								<div class="w-full flex flex-row items-center justify-between ">
+									<div class="flex flex-row items-center justify-center gap-[15px]">
+										<img class="rounded-[50%]" src="./images/author-2.jpg" width="37" height="37" alt="">
+										<div class=" flex flex-col ">
+											<h4 class="text-xs text-[#283C54] font-semibold">Денис Иванов</h4>
+											<p class="text-xs font-normal text-[#283C5480]">10.06.2020</p>
+										</div>
+									</div>
+									<i class="fa-solid fa-share text-[16px] cursor-pointer ease-in active:scale-80"></i>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<!-- Events Calendar section-->
+			<div class="w-full">
+				<h2 class="text-start mb-16 text-[24px] font-semibold text-[#163152]"><span
+						class="border-b-4 pb-4 border-[#00C6BD]">Календарь соревнований, янв</span>арь 2021</h2>
+				<div class="w-full flex flex-col ">
+					<div class="w-full flex items-center gap-[83px] p-5 text-base font-semibold text-[#163152]">
+						<p class="block w-[202px]">Название соревнования</p>
+						<p class="block w-[147px]">Даты проведения</p>
+						<p class="block w-[177px]">Участвующие классы</p>
+						<p class="block w-[85px] mr-[18px]">Категория</p>
+						<p class="block w-[154px]">Место проведения</p>
+					</div>
+					<div
+						class="w-full flex items-center gap-[83px] px-5 py-[17px] bg-[#F5F5F7] text-base font-normal text-[#283C54]">
+						<p class="block w-[202px]">Кубок Сибири</p>
+						<p class="block w-[147px]">10-15 января</p>
+						<p class="block w-[190px]">Буер Ледовый оптимист</p>
+						<p class="block w-[100px] ml-[-12px] mr-[5px]">БУЕР</p>
+						<p class="block w-[154px]">г. Новосибирск</p>
+					</div>
+					<div class="w-full flex items-center gap-[83px] px-5 py-[17px] text-base font-normal text-[#283C54]">
+						<p class="block w-[202px]">Черноморская регата</p>
+						<p class="block w-[147px]">12-18 января</p>
+						<p class="block w-[190px]">29-й, 420, 49-й FX, RS:X</p>
+						<p class="block w-[100px] ml-[-12px] mr-[5px]">Гонки флота</p>
+						<p class="block w-[154px]">г. Сочи</p>
+					</div>
+					<div
+						class="w-full flex items-center gap-[83px] px-5 py-[17px] bg-[#F5F5F7] text-base font-normal text-[#283C54]">
+						<p class="block w-[202px]">Первенство России</p>
+						<p class="block w-[147px]">19-23 января</p>
+						<p class="block w-[190px]">Кайтбординг курс-рейс</p>
+						<p class="block w-[100px] ml-[-12px] mr-[5px]">Кайтбординг</p>
+						<p class="block w-[154px]">г. Тольятти</p>
+					</div>
+					<div class="w-full flex items-center gap-[83px] px-5 py-[17px] text-base font-normal text-[#283C54]">
+						<p class="block w-[202px]">Sailing League</p>
+						<p class="block w-[147px]">20-22 января</p>
+						<p class="block w-[190px]">J70</p>
+						<p class="block w-[100px] ml-[-12px] mr-[5px]">Гонки флота</p>
+						<p class="block w-[154px]">г. Санкт-Петербург</p>
+					</div>
+					<div
+						class="w-full flex items-center gap-[83px] px-5 py-[17px] bg-[#F5F5F7] text-base font-normal text-[#283C54]">
+						<p class="block w-[202px]">Первенство класса</p>
+						<p class="block w-[147px]">25-29 января</p>
+						<p class="block w-[190px]">РУЯ: M</p>
+						<p class="block w-[100px] ml-[-12px] mr-[5px]">РУЯ</p>
+						<p class="block w-[154px]">г. Астрахань</p>
+					</div>
+				</div>
+			</div>
+			<!-- Form To Race Section -->
+			<div id="regatas" class="w-full flex items-center justify-end gap-[70px]">
+				<div class="w-[450px]">
+					<h2 class="text-start mb-9 text-[24px] font-semibold text-[#163152]">
+						Станьте участником регаты<br>
+						<span class="border-b-4 pb-4 border-[#00C6BD]">
+							Sochi Race Week 2021
+						</span>
+					</h2>
+					<p class="w-[370px] font-normal text-base text-[#283C54] mb-[30px]">
+						Заполните форму ниже и мы свяжемся с вами <br> в ближайшее время
+					</p>
+					<label class="flex flex-col gap-[10px]" for="input__name">
+						<span class="font-semibold text-base text-[#283C54]">Имя</span>
+						<input placeholder="Сергей" id="input__name"
+							class="outline-none border border-[#b6b9be] p-3 font-normal text-base text-[#283C54] mb-5 placeholder:text-[#b6b9be]"
+							type="text">
+					</label>
+					<label class="flex flex-col gap-[10px]" for="input__phone">
+						<span class="font-semibold text-base text-[#283C54]">Телефон</span>
+						<input placeholder="+7 999 555 66 77" id="input__phone"
+							class="outline-none border border-[#b6b9be] p-3 font-normal text-base text-[#283C54] mb-5 placeholder:text-[#b6b9be]"
+							type="text">
+					</label>
+					<label class="flex flex-col gap-[10px]" for="input__email">
+						<span class="font-semibold text-base text-[#283C54]">E-mail</span>
+						<input placeholder="Example@mail.com" id="input__email"
+							class="outline-none border border-[#b6b9be] p-3 font-normal text-base text-[#283C54] mb-[30px] placeholder:text-[#b6b9be] "
+							type="email">
+					</label>
+					<div class="flex items-center gap-[10px] text-sm font-normal text-[#283C54] mb-[22px]">
+						<input class="cursor-pointer w-5 h-5" type="checkbox" name="" id="">
+						Я даю согласие на обработку персональных данных
+					</div>
+					<button class="w-full h-[50px] text-[#FDFDFF] text-base font-semibold cursor-pointer bg-[#00C6BD]"
+						type="submit">Отправить</button>
+				</div>
+				<img class="h-[600px]" src="./images/forinput.png" width="600" height="600" alt="">
+			</div>
+			<!-- Contact section -->
+			<div id="contact" class="w-full flex items-center gap-[100px] mb-[120px]">
+				<img src="./images/map.png" srcset="./images/map@2x.png" width="670" height="350" alt="our location">
+				<div>
+					<h2 class="text-start mb-9 text-[24px] font-semibold text-[#163152]"><span
+							class="border-b-4 pb-4 border-[#00C6BD]">Контакт</span>ы</h2>
+					<h3 class="mb-[15px] text-base font-semibold text-[#163152]">Адрес:<span
+							class="font-normal text-[#283C54] ml-2">г. Сочи, ул. Бзугу, 9</span></h3>
+					<h3 class="mb-[15px] text-base font-semibold text-[#163152]">Телефон:<span
+							class="font-normal text-[#283C54] ml-2">8 (622) 62-05-63</span></h3>
+					<h3 class="mb-[15px] text-base font-semibold text-[#163152]">E-mail:<span
+							class="font-normal text-[#283C54] ml-2">yachtclub-sochi@mail.ru</span></h3>
+					<h3 class="mb-[15px] text-base font-semibold text-[#163152]">Мы в социальных сетях:</h3>
+					<div class="flex items-center gap-[15px]">
+						<i class="fa-brands fa-facebook-f w-10 h-10 rounded-[50%] border border-[#00C6BD] text-[18px] p-3"></i>
+						<i class="fa-brands fa-twitter w-10 h-10 rounded-[50%] border border-[#00C6BD] text-[18px] p-3"></i>
+						<i class="fa-brands fa-instagram w-10 h-10 rounded-[50%] border border-[#00C6BD] text-[18px] p-3"></i>
+					</div>
+				</div>
+			</div>
+		</main>
+		<!-- ! Footer section -->
+	</div>
+	<footer class="w-full border-t-1 border-[#1631521A]">
+		<div class="max-w-[1400px] mx-auto px-[98px] py-15 flex items-center justify-between">
+			<div class="w-[182px]">
+				<img class="mb-[30px]" src="./images/logotype.svg" width="100" height="106" alt="">
+				<p class="w-full text-[10px] font-normal text-[#283C54]">Политика конфиденциальности
+					Яхтклуб ©2020 Все права защищены </p>
+			</div>
+			<ul class="flex flex-col gap-[5px]">
+				<li>
+					<h3 class="text-[#163152] text-base font-semibold mb-[5px]">Компания</h3>
+				</li>
+				<li><a class="font-normal text-base text-[#283C54]" href="#">О нас</a></li>
+				<li><a class="font-normal text-base text-[#283C54]" href="#">Команда</a></li>
+				<li><a class="font-normal text-base text-[#283C54]" href="#">Новости</a></li>
+				<li><a class="font-normal text-base text-[#283C54]" href="#">Блог</a></li>
+				<li><a class="font-normal text-base text-[#283C54]" href="#">Галерея</a></li>
+			</ul>
+			<ul class="flex flex-col gap-[5px]">
+				<li>
+					<h3 class="text-[#163152] text-base font-semibold mb-[5px]">Яхт-клуб</h3>
+				</li>
+				<li><a class="font-normal text-base text-[#283C54]" href="#">Правила</a></li>
+				<li><a class="font-normal text-base text-[#283C54]" href="#">Стоимость</a></li>
+				<li><a class="font-normal text-base text-[#283C54]" href="#">Анкета</a></li>
+				<li><a class="font-normal text-base text-[#283C54]" href="#">FAQ</a></li>
+				<li><a class="font-normal text-base text-[#283C54]" href="#">Партнеры</a></li>
+			</ul>
+			<ul class="flex flex-col gap-[5px]">
+				<li>
+					<h3 class="text-[#163152] text-base font-semibold mb-[5px]">Услуги</h3>
+				</li>
+				<li><a class="font-normal text-base text-[#283C54]" href="#">Аренда яхты</a></li>
+				<li><a class="font-normal text-base text-[#283C54]" href="#">Свадьба на яхте</a></li>
+				<li><a class="font-normal text-base text-[#283C54]" href="#">День рождения</a></li>
+				<li><a class="font-normal text-base text-[#283C54]" href="#">Бизнес-встречи</a></li>
+				<li><a class="font-normal text-base text-[#283C54]" href="#">Прогулки</a></li>
+			</ul>
+			<ul class="flex flex-col gap-[5px]">
+				<li>
+					<h3 class="text-[#163152] text-base font-semibold mb-[5px]">Регаты</h3>
+				</li>
+				<li><a class="font-normal text-base text-[#283C54]" href="#">Корпоративные регаты</a></li>
+				<li><a class="font-normal text-base text-[#283C54]" href="#">Календарь мероприятий</a></li>
+				<li><a class="font-normal text-base text-[#283C54]" href="#">Стать участником</a></li>
+				<li><a class="font-normal text-base text-[#283C54]" href="#">Результаты регат</a></li>
+				<li><a class="font-normal text-base text-[#283C54]" href="#">Обучение</a></li>
+			</ul>
+		</div>
+	</footer>
+</body>
+
+</html>
